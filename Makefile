@@ -1,6 +1,8 @@
 CXX = g++
 CXXFLAGS = -Wall -std=c++11
 
+all: examheap
+
 examheap: examheap.o heap.o
 	$(CXX) $(CXXFLAGS) -o examheap examheap.o heap.o
 
